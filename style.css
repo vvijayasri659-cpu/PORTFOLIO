@@ -1,0 +1,67 @@
+#name{
+    color: rgba(134, 8, 237, 0.367);
+    transition:0.2s ease;
+}
+#name:hover{
+    color:black;
+    transform: translateX(-10px);
+}
+#na{
+    color: rgba(0, 0, 0, 0.949);
+}
+#n{
+    background-color:beige;
+    transition:0.2s ease;
+}
+#q{
+    color: rgba(134, 8, 237, 0.367);
+    transition: 0.2s ease;
+}
+#q:hover{
+    color: black;
+    transform: translateX(-10px);
+}
+#s{
+    color: rgba(134, 8, 237, 0.367);
+    transition: 0.2s ease;
+}
+#s:hover{
+    color: black;
+    transform: translateX(-10px);
+}
+#o{
+    color: rgba(134, 8, 237, 0.367);
+    transition: 0.2s ease;
+}
+#o:hover{
+    color: black;
+    transform: translateX(-10px);
+}
+.font{
+    font-size: 1.5rem;
+}
+#n:hover{
+    color:white;
+    transform: translateX(-10px);
+}
+#im{
+    transition: 0.2s ease;
+}
+#im:hover{
+    color: red;
+    transform:translateX(-10px);
+}
+th{
+    text-align: left;
+}
+body{
+    border: 5px solid rgb(169, 166, 168);
+    margin: 20px;
+    padding: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+fieldset a{
+    text-decoration: none;
+}
+
+
